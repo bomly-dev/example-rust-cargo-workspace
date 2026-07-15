@@ -1,0 +1,12 @@
+[package]
+name = "api"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+core-lib = { path = "../core" }
+time = "=0.1.45"
+
+[dev-dependencies]
+lazy_static = "=1.4.0"
