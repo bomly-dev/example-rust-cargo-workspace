@@ -6,6 +6,7 @@ license = "MIT"
 
 [dependencies]
 core-lib = { path = "../core" }
+regex = "=1.5.4"
 time = "=0.1.45"
 
 [dev-dependencies]
